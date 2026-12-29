@@ -33,6 +33,7 @@ Produces one finished 1080x1920 MP4 per brand. `examples/zara/` is a complete wo
 | `spoken` | Latin word on screen -> Urdu spelling the voice reads |
 | `paragraph_after` | Phrase indexes followed by a longer pause |
 | `raaz` | Phrase index of secret 1, 2, 3, then the phrase after which the tracker appears |
+| `major_from` | Optional: phrase index where the music turns major. Default: 4 after the third secret |
 | `scenes` | `id` (function in scenes.js), `from` (phrase index), `trans: "tear"` for a paper wipe, `source` strip text |
 | `sfx` | `[phrase, delay, name]`: pop, whoosh, stamp, boom, ding, sparkle, buzz, train, roll |
 

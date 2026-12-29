@@ -30,7 +30,7 @@ add(S['train'],.1,sum(np.sin(2*np.pi*q*T(.7)) for q in(587,740,880))*np.sin(np.p
 S['roll']=np.zeros(int(1.2*sr))
 for i in range(30):add(S['roll'],i*.036,flt(noise(.05),[180,2500],'band')*np.exp(-T(.05)*50),.2+i*.018)
 # music: 88 bpm pizzicato in D minor, brighter after the last reveal
-mus=np.zeros(N);b=60/88;ch=[(50,(62,65,69)),(46,(62,65,70)),(43,(62,67,70)),(45,(61,64,69))];last=tm['phrases'][st['raaz'][2]+4]['t0'];maj=[(50,(62,66,69)),(55,(62,67,71)),(47,(62,66,71)),(57,(61,64,69))]
+mus=np.zeros(N);b=60/88;ch=[(50,(62,65,69)),(46,(62,65,70)),(43,(62,67,70)),(45,(61,64,69))];last=tm['phrases'][st.get('major_from',st['raaz'][2]+4)]['t0'];maj=[(50,(62,66,69)),(55,(62,67,71)),(47,(62,66,71)),(57,(61,64,69))]
 for n in range(int(tm['dur']/(b/2))+1):
     t=n*b/2;bar=n//8;root,c=(maj if t>last else ch)[bar%4];k=n%8
     if k in(0,3,6):add(mus,t,pluck(root,.6),.34)
