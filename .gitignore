@@ -18,3 +18,5 @@ out/
 thumbnail.jpg
 preview.jpg
 thumbnail-cover.jpg
+# narration kept out of the public repo
+examples/louis-vuitton-long/voice.mp3
