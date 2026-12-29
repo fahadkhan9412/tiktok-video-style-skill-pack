@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# installed packages
+node_modules/
+.venv/
+venv/
+__pycache__/
+# build output (make.sh recreates these)
+*.mp4
+mix.*
+*.wav
+*.zip
+draft.json
+out/
