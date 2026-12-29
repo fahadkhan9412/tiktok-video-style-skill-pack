@@ -1,27 +1,53 @@
 # tiktok-video-style-skill-pack
 
-## Brand Kahani: all-in-one pack
+## Brand Kahani: poora skill pack
 
-**Claude ke saath:** is repo ki zip Claude mein skill ke taur par upload karein, phir likhein: "Nike ki brand kahani banao".
+Kisi bhi brand ki Urdu kahani, paper cut-out animation mein: **short video, long YouTube video, thumbnail, script aur sounds.**
+
+![Nike short ke tamam scenes](screenshots/nike.jpg)
+
+| Thumbnails | | |
+|---|---|---|
+| ![](screenshots/thumbnails/zara.jpg) | ![](screenshots/thumbnails/nike.jpg) | ![](screenshots/thumbnails/adidas-puma.jpg) |
+
+## Install
+
+**Claude app:** `brand-kahani.zip` ko Claude ki settings mein skill ke taur par upload karein (zip `./pack.sh` se banti hai). Phir likhein: "Bata ki brand kahani banao".
+
+**Claude Code:**
+
+    /plugin marketplace add fahadkhan9412/tiktok-video-style-skill-pack
+    /plugin install brand-kahani@brand-kahani-pack
+
+**Koi aur AI (Codex, Cursor waghera):** repo ka folder kholein aur likhein: "AGENTS.md parho aur Bata ki short video banao". AI ko commands chalane aur tasveer dekhne ki ijazat honi chahiye.
 
 **Khud chalana ho:** ffmpeg, Node aur Python chahiye.
 
     pip install -r requirements.txt
     npm install && npx playwright install chromium
-    ./make.sh examples/zara
+    ./new.sh short bata
+    ./preview.sh examples/bata
+    ./make.sh examples/bata voice.mp3
 
-| File | Kaam |
+## Pack mein kya hai
+
+| Cheez | Kahan |
 |---|---|
-| `SKILL.md` | Poora tareeqa, step by step |
-| `references/script-formula.md` | Script likhne ka formula |
-| `references/style-bible.md` | Animation, rang, layout |
-| `references/voice-and-sound.md` | Awaaz, raftaar, music, effects |
-| `references/account-analysis.md` | @noirvastories ka analysis |
-| `engine/` | Animation engine aur fonts |
-| `scripts/` | Timing, sound aur render |
-| `references/long-format.md` | Long YouTube videos (16:9) ka tareeqa |
-| `examples/adidas-puma-long/` | Long format ki 2 minute ki misaal: `./make.sh examples/adidas-puma-long` |
-| `examples/nike/` | Nike short |
-| `examples/zara/` | Poori misaal: script, scenes, awaaz, sources (`final.mp4` `make.sh` se banti hai) |
+| Poora tareeqa | `SKILL.md` |
+| Alag alag skills: short, long, thumbnail, script, sound | `skills/` |
+| Script ka formula | `references/script-formula.md` |
+| Style, rang, layout | `references/style-bible.md` |
+| Coding guide, screenshots ke saath | `references/coding-guide.md` |
+| Thumbnail guide, 5 designs | `references/thumbnails.md` |
+| Long video guide | `references/long-format.md` |
+| Awaaz, music, effects guide | `references/voice-and-sound.md` |
+| 21 characters | `engine/cast.js`, [tasveer](screenshots/characters.jpg) |
+| 28 objects | `engine/props.js`, [tasveer](screenshots/props.jpg) |
+| Tayyar scenes | `engine/kit.js` |
+| 22 sound effects, 7 background music | `sounds/` |
+| Khali templates (short, long) | `templates/` |
+| Sample videos ka poora code aur awaaz | `examples/zara`, `examples/nike`, `examples/adidas-puma-long` |
 
-**Awaaz:** draft ke liye muft Urdu awaaz (final video ke liye nahi) `scripts/free_voice.py` se ban jati hai (model alag se download hota hai, dekhein `references/long-format.md`). Behtar awaaz ke liye text-to-speech service ya apni recording use karein: `./make.sh examples/<brand> voice.mp3`
+**Awaaz:** emotion wali awaaz ke liye apni recording ya ElevenLabs jaisi service ka mp3 dein. `scripts/free_voice.py` ki muft awaaz sirf draft ke liye hai.
+
+**Logo:** brand ka logo ya photo lagani ho to `examples/<brand>/assets/` mein rakhein (sirf jis ki ijazat ho).

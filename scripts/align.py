@@ -7,7 +7,9 @@ def spoken(p,m):
     return p
 def wt(s):return max(1.5,sum(c.isalnum() for c in s))+.6
 def words(p,a,b):
-    w=[x for x in p.split() if x];m=[]
+    for k in SP: # a name of several Latin words stays together
+        if ' ' in k:p=p.replace(k,k.replace(' ','\x02'))
+    w=[x.replace('\x02',' ') for x in p.split(' ') if x];m=[]
     for x in w:
         if not any(c.isalnum() for c in x) and m:m[-1]+=x
         else:m.append(x)

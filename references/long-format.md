@@ -1,6 +1,6 @@
 # Long format (YouTube, 16:9)
 
-Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets, voice and sound as the short format, on a 1920x1080 canvas. Working example: `examples/adidas-puma-long/` (2 min 11 s).
+Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets, voice and sound as the short format, on a 1920x1080 canvas. Start with `./new.sh long <brand>`. Finished example: `examples/adidas-puma-long/` (2 min 7 s), every scene in `screenshots/adidas-puma-long.jpg`.
 
 ## Structure
 | Part | 2 min sample | 8-10 min video |
@@ -27,7 +27,7 @@ Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets
 | `say` | Free voice only: phrase index -> respelling, when a word is mispronounced |
 | scene `nochip` | Hides the chapter tag in that scene |
 
-`chapterCard(n, title, background, phraseIndex)` draws a title card. `THUMB()` in scenes.js draws the thumbnail.
+`chapterCard(n, title, background, phraseIndex)` draws a title card. Thumbnail: `thumbnail.json`, see `thumbnails.md` (the sample uses the older `THUMB()` in scenes.js).
 
 ## Layout (1920x1080)
 - Floor line y=850. Headline Urdu y=104 size 104, years y=70 size 190. Caption y=934, source y=1036.

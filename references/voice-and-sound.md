@@ -19,7 +19,31 @@ Pauses are mostly 0.3-0.7 s, and up to 0.9 s around reveals. #56 has one 2 s pau
 - Write brand names in Urdu script for the voice. Blank line = longer pause; "..." = suspense.
 - Do not clone the creator's voice.
 
-## Music and effects (made by `scripts/sound.py`, no licence needed)
-- Plucked strings in a minor key, 88 bpm, turning major at the last reveal. Dips while the voice speaks.
-- pop = object appears; whoosh = hard cut; tear = paper wipe; stamp = "no" or "closed"; boom = year or number; sparkle = envelope opens; ding = good reveal; roll = suspense.
-- One effect per action, always quieter than the voice. Master at -14 LUFS.
+## Music and effects (made in code by `scripts/soundkit.py`: no samples, no licence needed)
+The whole library is in `sounds/` as mp3, to listen to or use in any editor. The scripts make the sounds themselves, so `sounds/` is not needed to build a video. After changing soundkit.py: `python scripts/export_sounds.py`.
+
+| Effect | When |
+|---|---|
+| pop, click | an object appears / a small detail |
+| whoosh, swoosh_up | something flies in (hard cuts get a whoosh by themselves) |
+| tear, paper | paper wipe (automatic) / newspaper, letter, document |
+| stamp, buzz, fail | "closed", "no" / mistake / sad ending |
+| boom, heartbeat | year or big number / before a hard moment |
+| roll, riser, clock | suspense before a reveal / waiting, time passing |
+| ding, sparkle, win, cheer | good reveal / envelope opens / success / crowd |
+| cash, camera, typewriter, train | money / fame / a name or letter being written / travel |
+
+| Music mood | When |
+|---|---|
+| mystery, mystery2 | default; mystery2 for a change of chapter |
+| sad | loss, closing, hunger |
+| tension | fight, risk, just before the third secret |
+| upbeat | growth, travel, success |
+| desi | Pakistan or South Asia parts |
+| bright | the payoff and the ending |
+
+`"music":[[0,"mystery"],[11,"sad"],[23,"upbeat"],[31,"bright"]]`. Change mood 3-6 times in a short, at a scene start. All moods are 88 bpm and change cleanly.
+
+- One effect per action, always quieter than the voice; music dips while the voice speaks. Master at -14 LUFS.
+- A new effect: add `S['name']=...` in `soundkit.py`. A new mood: four bars of `(bass note, chord)` in `MOODS`.
+- Popular songs are not included and must not be added without a licence.
