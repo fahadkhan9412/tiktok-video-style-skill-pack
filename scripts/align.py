@@ -50,6 +50,6 @@ def main():
         c=np.concatenate([[0],np.cumsum(k[r:p])/k[r:p].sum()])
         for z in range(r,p):
             u,v=t0+(t1-t0)*c[z-r],t0+(t1-t0)*c[z-r+1];P.append(dict(i=z,t0=round(u,3),t1=round(v,3),words=words(ph[z],u,v)))
-    json.dump(dict(dur=round(end+.18,2),phrases=P),open(sys.argv[3],'w'),ensure_ascii=False)
+    json.dump(dict(dur=round(end+.18+st.get('hold',0),2),phrases=P),open(sys.argv[3],'w'),ensure_ascii=False)
     print('cost',D[S+1][n],'dur',end);[print(q['i'],q['t0'],q['t1'],ph[q['i']]) for q in P]
 if __name__=='__main__':main()

@@ -1,0 +1,44 @@
+# Long format (YouTube, 16:9)
+
+Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets, voice and sound as the short format, on a 1920x1080 canvas. Working example: `examples/adidas-puma-long/` (2 min 11 s).
+
+## Structure
+| Part | 2 min sample | 8-10 min video |
+|---|---|---|
+| Cold open: the conflict in one breath | 0-10 s | 0-20 s |
+| Promise: three secrets, the third is about the viewer | 10-17 s | 20-40 s |
+| Chapters, each with a title card | 4 | 6-8, 60-90 s each |
+| Secrets | one in chapters 2, 2 and 4 | at about 25%, 55% and 85% |
+| Payoff, then a question for the comments | last 15 s | last 30 s |
+| End screen (`hold`) | 7 s | 10-20 s |
+
+- Words: about 145 a minute with the free voice at pace 1.2. 8 minutes is about 1,150 words.
+- Change the scene every 4-9 seconds, and the picture inside it on every phrase or two.
+- End each chapter on an open question. Do not pad: more length needs more facts and sources (about 4 a minute).
+- Build it chapter by chapter: preview stills for one chapter before writing the next scenes.
+
+## Extra story.json fields
+| Field | Meaning |
+|---|---|
+| `format` | `"long"` |
+| `chapters` | `from` (phrase index of the card), `title` (Urdu, on screen), `en` (Roman text for the YouTube description) |
+| `hold` | Silent seconds at the end for YouTube's end screen elements |
+| `pace`, `gap`, `gap_paragraph` | Free voice only: slowness, pause after a sentence, pause after a paragraph |
+| `say` | Free voice only: phrase index -> respelling, when a word is mispronounced |
+| scene `nochip` | Hides the chapter tag in that scene |
+
+`chapterCard(n, title, background, phraseIndex)` draws a title card. `THUMB()` in scenes.js draws the thumbnail.
+
+## Layout (1920x1080)
+- Floor line y=850. Headline Urdu y=104 size 104, years y=70 size 190. Caption y=934, source y=1036.
+- Keep art between y=260 and y=850. Badge and chapter tag top left, tracker top right: headlines stay between x=450 and x=1500.
+- Puppets: scale 0.7-0.76 for main people, 0.4-0.5 for crowds. Use the width: two sides, not one centre.
+
+## Voice
+- Free: Piper `ur_PK-fasih-medium` (MIT licence), offline, exact timing. Flatter than the paid voice and weak on some names; respell with `say`, then transcribe to check.
+  `FREE_VOICE=/path/ur_PK-fasih-medium.onnx ./make.sh examples/<b>`
+  Model: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ur_PK-fasih-medium.tar.bz2
+- Paid or your own recording: `./make.sh examples/<b> voice.mp3` aligns it as usual. Prices seen: elevenlabs_v4 about 3.7 credits for 1,070 characters, its Turbo version and Text to Speech V2 about 1.05 for 350 characters.
+
+## Output
+`final.mp4`, `chapters.txt` (paste into the YouTube description; starts at 00:00, each chapter 10 s or longer) and `thumbnail.jpg` (1280x720).

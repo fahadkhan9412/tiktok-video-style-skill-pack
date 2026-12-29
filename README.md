@@ -19,6 +19,9 @@
 | `references/account-analysis.md` | @noirvastories ka analysis |
 | `engine/` | Animation engine aur fonts |
 | `scripts/` | Timing, sound aur render |
+| `references/long-format.md` | Long YouTube videos (16:9) ka tareeqa |
+| `examples/adidas-puma-long/` | Long format ki 2 minute ki misaal: `./make.sh examples/adidas-puma-long` |
+| `examples/nike/` | Nike short |
 | `examples/zara/` | Poori misaal: script, scenes, awaaz, sources (`final.mp4` `make.sh` se banti hai) |
 
-Nayi awaaz ke liye text-to-speech service chahiye; is pack mein awaaz banane wala tool nahi hai.
+**Awaaz:** muft Urdu awaaz `scripts/free_voice.py` se ban jati hai (model alag se download hota hai, dekhein `references/long-format.md`). Behtar awaaz ke liye text-to-speech service ya apni recording use karein: `./make.sh examples/<brand> voice.mp3`

@@ -31,8 +31,9 @@ S['roll']=np.zeros(int(1.2*sr))
 for i in range(30):add(S['roll'],i*.036,flt(noise(.05),[180,2500],'band')*np.exp(-T(.05)*50),.2+i*.018)
 # music: 88 bpm pizzicato in D minor, brighter after the last reveal
 mus=np.zeros(N);b=60/88;ch=[(50,(62,65,69)),(46,(62,65,70)),(43,(62,67,70)),(45,(61,64,69))];last=tm['phrases'][st.get('major_from',st['raaz'][2]+4)]['t0'];maj=[(50,(62,66,69)),(55,(62,67,71)),(47,(62,66,71)),(57,(61,64,69))]
+chs=[tm['phrases'][c['from']]['t0'] for c in st.get('chapters',[])];alt=[(43,(62,67,70)),(50,(62,65,69)),(46,(62,65,70)),(48,(64,67,72))] # long videos: chapters alternate progressions
 for n in range(int(tm['dur']/(b/2))+1):
-    t=n*b/2;bar=n//8;root,c=(maj if t>last else ch)[bar%4];k=n%8
+    t=n*b/2;bar=n//8;cn=sum(t>=x for x in chs);root,c=(maj if t>last else alt if cn%2 else ch)[bar%4];k=n%8
     if k in(0,3,6):add(mus,t,pluck(root,.6),.34)
     if k in(2,4,7):add(mus,t,sum(pluck(m,.3) for m in c),.10)
     if bar%2 and k in(1,3,5,6):add(mus,t,pluck(c[(k*2+bar)%3]+12,.4),.15)

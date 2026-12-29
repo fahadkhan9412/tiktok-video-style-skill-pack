@@ -1,11 +1,13 @@
 ---
 name: brand-kahani
-description: Make 60-110 second vertical (9:16) Urdu brand-story videos in a paper cut-out animation style with a "teen raaz" (three secrets) script, word-by-word Nastaliq captions, source strips, Urdu voice-over, music and sound effects. Use when the user asks for a brand kahani, brand story, "same style" TikTok/Reel, or a new episode about any brand (Zara, Nike, Bata, etc.), or wants only the script, voice settings or storyboard for one.
+description: Make Urdu brand-story videos, either 60-110 second vertical shorts (9:16) or long YouTube videos (16:9, 2-10 minutes, with chapters, end screen and thumbnail), in a paper cut-out animation style with a "teen raaz" (three secrets) script, word-by-word Nastaliq captions, source strips, Urdu voice-over, music and sound effects. Use when the user asks for a brand kahani, brand story, "same style" TikTok/Reel, a long YouTube version, or a new episode about any brand (Zara, Nike, Bata, etc.), or wants only the script, voice settings or storyboard for one.
 ---
 
 # Brand Kahani
 
-Produces one finished 1080x1920 MP4 per brand. `examples/zara/` is a complete working episode: copy it, then replace the story.
+Produces one finished MP4 per brand: 1080x1920 by default, or 1920x1080 for YouTube when story.json has `"format": "long"`. **For long videos read `references/long-format.md` first** and copy `examples/adidas-puma-long/`.
+
+For shorts, `examples/zara/` is a complete working episode: copy it, then replace the story.
 
 ## Workflow
 
@@ -17,7 +19,7 @@ Produces one finished 1080x1920 MP4 per brand. `examples/zara/` is a complete wo
    `python scripts/draft_timing.py examples/<b>/story.json draft.json`
    `node scripts/render.mjs examples/<b> draft.json still:out/s 1.5,4,7.2`
    Look at every scene. Fix overlaps between headline, tracker, faces and captions.
-6. **Voice.** See `references/voice-and-sound.md`. Quote the price first. Generate the whole script as one take.
+6. **Voice.** See `references/voice-and-sound.md`. A free offline voice is available: `scripts/free_voice.py` (see `references/long-format.md`). Quote the price first. Generate the whole script as one take.
 7. **Align.** `python scripts/align.py examples/<b>/story.json voice.mp3 timing.json`. Check the printed phrase times against the audio's pauses, or transcribe a few windows.
 8. **Sound.** `python scripts/sound.py examples/<b>/story.json timing.json voice.mp3 mix.wav`
 9. **Render and join.** `node scripts/render.mjs examples/<b> timing.json video.mp4`, then
