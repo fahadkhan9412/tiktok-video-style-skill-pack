@@ -12,7 +12,7 @@ Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets
 | Payoff, then a question for the comments | last 15 s | last 30 s |
 | End screen (`hold`) | 7 s | 10-20 s |
 
-- Words: about 145 a minute with the free voice at pace 1.2. 8 minutes is about 1,150 words.
+- Words: about 145 a minute (both the Aryaveer voice and the free draft voice at pace 1.2). 8 minutes is about 1,150 words.
 - Change the scene every 4-9 seconds, and the picture inside it on every phrase or two.
 - End each chapter on an open question. Do not pad: more length needs more facts and sources (about 4 a minute).
 - Build it chapter by chapter: preview stills for one chapter before writing the next scenes.
