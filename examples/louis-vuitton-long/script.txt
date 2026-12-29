@@ -1,0 +1,411 @@
+# TITLE The Boy Who Became Louis Vuitton
+[hook | Kantar BrandZ, 2026]
+! 0:ONE 0:*NAME*
+This is one of the most famous logos on Earth. ^boom
+You have seen it in airports, ^pop
+in music videos, ^pop
+and on the arm of a stranger. ^pop
+[hook2 | Louis Vuitton · Heritage]
+! 0:HE 0:NEVER 0:*SAW* 0:*IT*
+But the man whose name it carries, ^riser
+never saw it. ^stamp
+Not once.
+[poor | Biography.com]
+! 0:NO 1:*MONEY*
+He left home at thirteen, ^pop
+with almost no money, ^pop
+and he walked to Paris. ^whoosh
+
+[raaz | - | tear]
+! 0:THREE 0:*SECRETS*
+In this story, there are three secrets. ^pop,pop@.2,pop@.4
+And the third one,
+[viewer | -]
+! 0:IN 0:YOUR 0:*HANDS?*
+may have been in your own hands. ^sparkle
+Let's open the first page. ^paper
+
+## The Boy Who Walked | #1f6f78
+Chapter one. ^boom
+The boy who walked.
+[anchay | Biography.com · Wikipedia]
+! 0:*1821*
+Eighteen twenty-one, eastern France. ^boom
+In the tiny village of Anchay, ^pop
+Louis Vuitton is born.
+[family | Wikipedia · Louis Vuitton (designer)]
+! 0:FARMERS 1:*AND* 1:*HATS*
+His family are farmers and carpenters. ^pop
+His mother makes hats. ^pop
+But when Louis is only ten, ^heartbeat
+she dies.
+[leave | Biography.com]
+! 0:*1835*
+Life at home becomes hard and cold.
+So in the spring of eighteen thirty-five, ^boom
+at thirteen years old, ^pop
+he walks out of the door. ^whoosh
+[road | Biography.com]
+! 0:470 0:*KM*
+Paris is about four hundred and seventy kilometres away. ^stamp
+He has no carriage. ^buzz
+He has no plan. ^buzz
+He has two feet. ^ding
+[jobs | Biography.com]
+! 0:TWO 0:*YEARS*
+On the way, he takes any job he can find. ^pop
+He works, he eats, he walks again. ^pop
+The journey takes about two years. ^clock
+[paris | Louis Vuitton · Heritage]
+! 0:*1837*
+And then, in eighteen thirty-seven, ^boom
+he sees Paris. ^win
+
+## The Box Packer | #6b3a5b
+Chapter two. ^boom
+The box packer.
+[marechal | Louis Vuitton · Heritage]
+! 0:AN 0:*APPRENTICE*
+Louis finds work with a man called Maréchal. ^pop
+He is a master box maker and packer. ^pop
+And this is a real profession.
+[dresses | Quartz · Louis Vuitton history]
+! 0:HUGE 0:*DRESSES*
+Rich women own enormous dresses. ^pop
+When they travel, ^train
+somebody has to fold everything, ^paper
+and pack it so nothing breaks. ^ding
+[env1 | - | tear]
+! 0:SECRET 0:*ONE*
+So here is the first secret. ^sparkle@.35
+[packer | Louis Vuitton · Heritage]
+! 0:HE 0:PACKED 0:*BOXES*
+Louis Vuitton did not begin with handbags. ^stamp
+He packed other people's clothes. ^pop
+And he did it for seventeen years. ^clock
+[eugenie | Biography.com]
+! 0:THE 0:*EMPRESS*
+He became so good, that a very special client noticed. ^riser
+The wife of Napoleon the Third. ^cheer
+Empress Eugénie. ^ding
+[palace | Biography.com]
+! 0:DOORS 0:*OPEN*
+He was now packing for a palace. ^pop
+And when the Empress trusts you, ^pop
+all of rich Paris wants you too. ^cash
+
+## One Flat Idea | #2f5fa8 | tear
+Chapter three. ^boom
+One flat idea.
+[shop54 | Louis Vuitton · Heritage]
+! 0:*1854*
+Eighteen fifty-four. ^boom
+Louis opens his own shop in Paris, ^pop
+near the Place Vendôme.
+[poster | Quartz · Grailed]
+! 0:HIS 0:FIRST 0:*AD*
+A small poster outside says: ^paper
+Securely packs the most fragile objects. ^typewriter
+Specialising in packing fashions. ^typewriter
+[round | Louis Vuitton trunk history]
+! 0:ROUND 0:*LIDS*
+But Louis sees a problem that everyone ignores. ^riser
+In those days, travel trunks have round lids. ^pop
+Rain rolls off them. ^pop
+But you cannot stack them! ^buzz
+[trains | Louis Vuitton · Heritage]
+! 0:TRAINS 1:*AND* 1:*SHIPS*
+And the world is changing. ^train
+Trains and steamships are full of luggage. ^pop
+Round trunks roll, slide and waste space. ^fail
+[flat | Purseblog · Grailed]
+! 0:*1858*
+So in eighteen fifty-eight, ^boom
+he makes the trunk flat. ^stamp
+Flat on top. Flat on the bottom. ^pop,pop@.5
+[stack | Louis Vuitton · Heritage]
+! 0:JUST 0:*STACK* 0:IT
+Now you can stack them like bricks. ^pop,pop@.3,pop@.6
+He covers them in light, waterproof canvas, ^pop
+in a quiet grey. ^ding
+[asnieres | Louis Vuitton · Heritage]
+! 0:*1859*
+Orders explode. ^cash
+In eighteen fifty-nine, he builds a workshop in Asnières, ^pop
+beside the river, just outside Paris.
+And it still makes trunks today! ^win
+
+## Everything Gone | #5a2a2f | tear
+Chapter four. ^boom
+Everything gone.
+[war | Biography.com]
+! 0:*1870*
+Eighteen seventy. War. ^boom
+The Prussian army surrounds Paris, ^heartbeat
+and Louis has to leave his workshop. ^pop
+[ruins | Biography.com]
+! 0:NOTHING 0:*LEFT*
+When he returns, the village is in ruins. ^fail
+His tools are stolen. ^buzz
+His workers are gone. ^buzz
+His shop is destroyed. ^stamp
+[age | Biography.com]
+! 0:START 1:*AGAIN?*
+He is nearly fifty years old.
+After all those years, he is back at the start. ^clock
+What would you do?
+[scribe | Biography.com]
+! 0:*1* 0:RUE 0:SCRIBE
+Louis opens a new shop, ^pop
+at number one, Rue Scribe. ^stamp
+It is better than the old one! ^ding
+[jockey | Biography.com]
+! 0:NEW 0:*NEIGHBOURS*
+Next door is the Jockey Club, ^pop
+full of the richest men in Paris. ^cash
+And from here, ^riser
+the real story begins. ^whoosh
+
+## The Copycats | #7a5a1f | tear
+Chapter five. ^boom
+The copycats.
+[copies | Louis Vuitton · Brand protection]
+! 0:COPY 0:*COPY* 0:COPY
+Success brings a new enemy. ^riser
+Everybody copies his trunks. ^pop,pop@.2,pop@.4
+The flat shape. The grey canvas. Everything. ^buzz
+[stripes | Louis Vuitton · Heritage]
+! 0:NEW 0:*STRIPES*
+So Louis changes the canvas to stripes. ^whoosh
+And they copy the stripes. ^fail
+[damier | SCMP Style · 1888]
+! 0:*1888*
+In eighteen eighty-eight, he tries a chessboard. ^pop
+It is called Damier. ^ding
+And they copy that too. ^fail
+[lock | Louis Vuitton · A Legendary History]
+! 0:THE 0:*LOCK*
+Meanwhile, his son Georges works on a lock. ^click
+A lock that no thief can pick. ^stamp
+They are so sure of it, that Georges makes a challenge. ^riser
+[houdini | Louis Vuitton · A Legendary History]
+! 0:HARRY 0:*HOUDINI*
+To the greatest escape artist alive. ^roll
+Harry Houdini! ^boom
+Escape from a Vuitton trunk, he says, in a newspaper. ^paper
+Houdini never accepted. ^stamp
+[death | Wikipedia · Louis Vuitton (designer)]
+! 0:*1892*
+Then, in February eighteen ninety-two, ^heartbeat
+Louis Vuitton dies.
+He is seventy years old.
+[georges | Louis Vuitton · Heritage]
+! 0:THE 0:*SON*
+Georges now has his father's name, ^pop
+his father's company, ^pop
+and his father's problem. The copies. ^buzz
+[design | Louis Vuitton · Heritage]
+! 0:*1896*
+So in eighteen ninety-six, he sits down and draws. ^typewriter
+Flowers. Diamonds. Circles. ^pop,pop@.5,pop@1
+A pattern so complex, that it is very hard to fake. ^riser
+[initials | Louis Vuitton · Heritage]
+! 0:*L* 1:AND 1:*V*
+And in the middle, two letters. ^roll
+An L, and a V. ^boom
+His father's initials. ^win
+[env2 | - | tear]
+! 0:SECRET 0:*TWO*
+And that is the second secret. ^sparkle@.35
+[weapon | Louis Vuitton · Heritage]
+! 0:NOT 0:*DECORATION*
+The famous monogram was not made as decoration.
+It was a weapon against fakes. ^stamp
+And it was a goodbye, from a son to his father. ^ding
+[never | Louis Vuitton · Heritage]
+! 0:FOUR 0:YEARS 0:*LATE*
+Louis had been dead for four years. ^clock
+He never saw it.
+[irony | Louis Vuitton FAQ · 2010 figures]
+! 0:10,673 0:*RAIDS*
+And did it stop the fakes? ^riser
+Not exactly. ^fail
+In two thousand and ten alone, ^boom
+the company counted more than ten thousand raids. ^stamp
+
+## Bright Lights, Dark Years | #2a2350 | tear
+Chapter six. ^boom
+Bright lights, dark years.
+[champs | Louis Vuitton · Bonjour Paris]
+! 0:*1914*
+In nineteen fourteen, Georges opens a palace of a shop, ^boom
+on the Champs-Élysées. ^cheer
+They call it the biggest travel store in the world. ^camera
+[speedy | Sotheby's · Rebag]
+! 0:*1930*
+Then travel gets faster. Trains, cars, planes. ^train
+So in nineteen thirty, comes a small, soft bag. ^pop
+The Speedy. ^ding
+[hepburn | Sotheby's]
+! 0:A 0:SMALLER 0:*ONE*
+Years later, a film star asks for a smaller one. ^camera
+Audrey Hepburn. ^camera
+And the trunk maker becomes a handbag maker. ^win
+[vichy | The Forward · Bonvicini, 2004]
+! 0:THE 0:DARK 0:*PART*
+But there is a darker page in this story. ^heartbeat
+During the Second World War, Germany occupies France.
+[book | The Forward · Bonvicini, 2004]
+! 0:A 0:BOOK 0:*CLAIMS*
+In two thousand and four, a journalist published a book. ^paper
+It claims members of the family, ^pop
+supported the Vichy government, ^stamp
+which worked with the Nazis. ^heartbeat
+[after | The Forward]
+! 0:*THE* 0:*QUESTION*
+According to reports, none of them was charged after the war. ^pop
+But the question never fully went away. ^clock
+
+## The Takeover | #14532f | tear
+Chapter seven. ^boom
+The takeover.
+[two | Moodie Davitt Report]
+! 0:ONLY 0:*TWO* 0:SHOPS
+It is nineteen seventy-seven. ^boom
+This famous name has only two shops. ^pop,pop@.3
+Two! ^stamp
+[racamier | Leatherbiz · Wikipedia]
+! 0:AGE 0:*65*
+A man from the steel business takes over. ^pop
+Henry Racamier, husband of a Vuitton daughter. ^pop
+He is sixty-five, when most people retire. ^clock
+[fifteen | Encyclopedia.com]
+! 0:*15* 0:TIMES
+And he has one simple idea. ^riser
+Open our own shops, all over the world. ^pop
+In seven years, sales grow fifteen times! ^cash
+[merger | LVMH · 1987]
+! 0:*1987*
+In nineteen eighty-seven, he joins with Moët Hennessy. ^boom
+Champagne, cognac and handbags. ^pop,pop@.4,pop@.8
+The new giant is called LVMH. ^win
+[arnault | Fortune · Encyclopedia.com]
+! 0:A 0:YOUNG 0:*BUYER*
+But the partners start to fight. ^buzz
+And a younger man is watching. ^riser
+Bernard Arnault. ^boom
+[dior | Fortune]
+! 0:HE 0:OWNS 0:*DIOR*
+He already owns Christian Dior. ^pop
+Now he starts buying shares. ^cash
+And more shares. ^cash
+And more. ^cash
+[percent | Wikipedia · Bernard Arnault]
+! 0:43.5 0:*PERCENT*
+By nineteen eighty-nine, he controls more than forty percent. ^boom
+The old man fights back in court. ^stamp
+The battle lasts about eighteen months. ^clock
+[resign | UPI Archives, 1990]
+! 0:*1990*
+In April nineteen ninety, Racamier resigns. ^fail
+The name on the door is still Vuitton. ^pop
+But the family has lost control. ^stamp
+
+## The Reinvention | #8a2f5a | tear
+Chapter eight. ^boom
+The reinvention.
+[jacobs | Sotheby's · Fashionphile]
+! 0:*1997*
+In nineteen ninety-seven, an American designer arrives. ^boom
+Marc Jacobs. ^camera
+And he makes something the house never had. Clothes. ^ding
+[sprouse | Sotheby's]
+! 0:*GRAFFITI!*
+In two thousand and one, ^boom
+he lets an artist spray graffiti on the sacred monogram! ^whoosh
+Some people are shocked. ^buzz
+The shops are not. ^cash
+[murakami | Sotheby's]
+! 0:33 0:*COLOURS*
+Then Takashi Murakami, from Japan, ^pop
+prints it in thirty-three colours. ^pop,pop@.2,pop@.4,pop@.6
+An old pattern is suddenly young again. ^win
+[abloh | AP · Andscape]
+! 0:*2018*
+In twenty eighteen, Virgil Abloh takes over menswear. ^boom
+He is the first Black artistic director in the house's history. ^cheer
+[pharrell | Business of Fashion · Wallpaper]
+! 0:*2023*
+After his death, a musician follows him. ^pop
+Pharrell Williams. ^camera
+His first show closes a bridge in Paris. ^cheer
+[cup | FIFA · Yanko Design, 2026]
+! 0:THE 0:WORLD 0:*CUP*
+And the trunks? They never stopped. ^riser
+Since twenty ten, the football World Cup trophy travels, ^cheer
+in a Louis Vuitton trunk! ^win
+
+## The Secret In Your Hands | #a8472a | tear
+Chapter nine. ^boom
+The secret in your hands.
+[ask | Louis Vuitton FAQ]
+! 0:WHAT 0:IS 0:IT 0:*MADE* 0:*OF?*
+Now, the last envelope. ^heartbeat
+Think of that famous brown bag. ^pop
+What is it made of? ^clock
+Most people say, leather. ^buzz
+[env3 | - | tear]
+! 0:SECRET 0:*THREE*
+But here is the third secret. ^sparkle@.35
+[canvas | Louis Vuitton FAQ · Rebag]
+! 0:NOT 0:*LEATHER!*
+The classic monogram bag is not leather. ^stamp
+It is canvas. Cotton, with a coating on top. ^pop,pop@.5
+Usually, only the handles and edges are leather. ^ding
+[same | Louis Vuitton · Heritage]
+! 0:THE 0:SAME 0:*IDEA*
+Light, strong and waterproof. ^pop,pop@.4,pop@.8
+It is the same idea, that Louis had for his trunks. ^ding
+[pay | Louis Vuitton FAQ]
+! 0:SO 0:WHAT 0:DO 0:YOU 0:*PAY* 0:*FOR?*
+So what are people really paying for? ^riser
+The craft, yes. ^pop
+But also the story, and the name. ^sparkle
+[sale | Louis Vuitton FAQ]
+! 0:*SALE?* 1:NEVER
+The company says it never discounts. ^stamp
+No sales. No outlets. ^buzz,buzz@.5
+[burn | The Fashion Law]
+! 0:TRUE 0:OR 0:*FALSE?*
+You may have heard, that they burn unsold bags. ^riser
+Many websites repeat it. ^pop
+But we found no solid public proof. ^stamp
+[hermes | Kantar BrandZ, 2026]
+! 0:*NUMBER* 0:*TWO*
+And even giants can slip. ^riser
+In twenty twenty-six, Hermès passed Louis Vuitton, ^boom
+as the most valuable luxury brand in the world. ^stamp
+[value | Kantar BrandZ, 2026]
+! 0:$87.5 0:*BILLION*
+But the name is still worth, ^roll
+more than eighty-seven billion dollars. ^cash,boom
+
+[back | Louis Vuitton · Heritage | tear nochip]
+! 0:THE 0:LONG 0:*ROAD*
+So remember that road from Anchay.
+A boy of thirteen. No money. ^pop
+Four hundred and seventy kilometres to go. ^pop
+[back2 | - | nochip]
+! 0:NOW 0:YOU 0:*KNOW*
+The next time you see those two letters, ^riser
+you will know something, ^pop
+that Louis Vuitton himself never knew. ^sparkle
+[next | - | tear nochip]
+! 0:WHO 0:IS 0:*NEXT?*
+So, whose story should we tell next? ^whoosh
+Gucci? ^pop
+Or Hermès? ^pop
+Write it in the comments.
+[end | - | tear nochip]
+! 0:THANK 0:*YOU*
+And subscribe, so you don't miss it. ^ding

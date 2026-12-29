@@ -47,6 +47,7 @@ New lead: `const phil=o=>CAST.founder({hair:'#b98a3c',top:'#1f6f78',...o})`. One
 
 ## Objects (`screenshots/props.jpg`)
 `put(PROPS.shoe('#d62839'),x,y,scale,rotation)`. Also `PROPS.price('$35')`, `PROPS.calendar('1964')`, `PROPS.word('ZARA',150)`, `PROPS.news('TITLE')`, `PROPS.factory('NAME')`. The user's pictures: `photo('logo.png',500)` from the episode's `assets/`.
+`logo('logo.png',300,'#d9a94a')` is that picture in one flat colour with no edge, for patterns, signs and prints (draw with `X.drawImage`). `shopAt({sign:'NAME',trunks:['#5a3826','#cfae82']},x)` shows trunks in the shop window. See the trunk, bag and monogram drawings in `examples/louis-vuitton-long/scenes.src.js`.
 
 **Draw your own** with flat shapes, a darker shade on one side, 5-15 shapes in total. `prop` caches it and adds the cream die-cut edge and shadow:
 ```js

@@ -29,6 +29,15 @@ Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets
 
 `chapterCard(n, title, background, phraseIndex)` draws a title card. Thumbnail: `thumbnail.json`, see `thumbnails.md` (the sample uses the older `THUMB()` in scenes.js).
 
+## English videos and script.txt (10 minute example: `examples/louis-vuitton-long/`)
+`"lang": "en"` switches text to left-to-right, English fonts and an English chapter tag. For long videos write the story in one readable file instead of story.json:
+- `script.txt`: `## Chapter | #colour | tear`, `[sceneId | source | tear]`, `! 0:WORD 0:*RED*` (headline words, with the phrase that pops them), then one phrase per line with sounds after `^` (`^pop,pop@.5`). A blank line is a longer pause.
+- `meta.json`: title, lang, episode, hold, secrets and music by scene id.
+- `scenes.src.js`: `const SCENES={...}`. Write `@scene.2` for phrase 2 of that scene, so adding lines never breaks the timing. Chapter cards are made for you.
+- `python3 scripts/build_script.py examples/<brand>` writes story.json and scenes.js and lists scenes without a drawing. Never edit those two by hand.
+
+English draft voice (timing only): `pip install sherpa-onnx==1.10.46` and the model folder `kokoro-multi-lang-v1_0` as the voice path of `free_voice.py`. 1,350 words came to 9 min 50 s at pace 1.09.
+
 ## Layout (1920x1080)
 - Floor line y=850. Headline Urdu y=104 size 104, years y=70 size 190. Caption y=934, source y=1036.
 - Keep art between y=260 and y=850. Badge and chapter tag top left, tracker top right: headlines stay between x=450 and x=1500.

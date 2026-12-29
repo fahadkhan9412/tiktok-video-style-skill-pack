@@ -46,8 +46,8 @@ Kisi bhi brand ki Urdu kahani, paper cut-out animation mein: **short video, long
 | Tayyar scenes | `engine/kit.js` |
 | 22 sound effects, 7 background music | `sounds/` |
 | Khali templates (short, long) | `templates/` |
-| Sample videos ka poora code aur awaaz | `examples/zara`, `examples/nike`, `examples/adidas-puma-long` |
+| Sample videos ka poora code aur awaaz | `examples/zara`, `examples/nike`, `examples/adidas-puma-long`, `examples/louis-vuitton-long` (10 minute, English) |
 
 **Awaaz:** emotion wali awaaz ke liye apni recording ya ElevenLabs jaisi service ka mp3 dein. `scripts/free_voice.py` ki muft awaaz sirf draft ke liye hai.
 
-**Logo:** brand ka logo ya photo lagani ho to `examples/<brand>/assets/` mein rakhein (sirf jis ki ijazat ho).
+**Logo:** brand ka logo ya photo lagani ho to `examples/<brand>/assets/` mein rakhein (logo brand ka trademark hota hai).

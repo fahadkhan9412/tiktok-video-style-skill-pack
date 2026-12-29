@@ -13,7 +13,7 @@ def words(p,a,b):
     for x in w:
         if not any(c.isalnum() for c in x) and m:m[-1]+=x
         else:m.append(x)
-    k=np.array([wt(SP.get(x,x)) for x in m]);e=np.concatenate([[0],np.cumsum(k)/k.sum()])
+    k=np.array([wt(spoken(x,SP)) for x in m]);e=np.concatenate([[0],np.cumsum(k)/k.sum()])
     return [dict(s=x,t0=round(a+(b-a)*e[i],3),t1=round(a+(b-a)*e[i+1],3)) for i,x in enumerate(m)]
 def main():
     st=json.load(open(sys.argv[1]));sr=16000;SP.update(st['spoken'])

@@ -53,7 +53,7 @@ ffmpeg, Node with Playwright and Chromium, Python with numpy and scipy (`require
 ## Rules
 
 - Use your own series name and number. Do not copy @noirvastories' handle, artwork, voice or script text.
-- Real brands: names in plain type. Draw no logo from memory; use a logo or product photo only if the user supplies it, in `examples/<brand>/assets/`, shown with `photo('logo.png', 500)`.
+- Real brands: names in plain type. Draw no logo from memory. If the user asks for the real logo or supplies it, put the file in `examples/<brand>/assets/` (Wikimedia Commons has most as SVG; look at it before use, note where it came from in SOURCES.md) and show it with `photo('logo.png', 500)` or, in one flat colour, `logo('logo.png', 300, '#fff')`. Tell the user it is the brand's trademark.
 - Real people are shown as generic cartoon characters, not as a likeness.
 - Do not imply the brand made or approved the video. Put the source on screen while a claim is spoken.
 - Do not clone a real person's voice without their permission.

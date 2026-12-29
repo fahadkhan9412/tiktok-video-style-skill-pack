@@ -14,7 +14,7 @@ if fr!=sorted(set(fr)):E.append('scene "from" numbers must go up, without repeat
 body=js.split('const HEAD')[0]
 for s in sc:
     idx(s['from'],'scene '+s['id'])
-    if not re.search(r'(^|[\s,{])'+re.escape(s['id'])+r'\s*[:(]',body,re.M):E.append(f'scenes.js has no scene called {s["id"]}')
+    if not re.search(r'(^|[\s,{.])'+re.escape(s['id'])+r'\s*[:(=]',body,re.M):E.append(f'scenes.js has no scene called {s["id"]}')
 for a,b in zip(fr,fr[1:]+[n]):
     if b-a>5:W.append(f'scene from phrase {a} holds {b-a} phrases: change the picture more often')
 for i,dt,k in st['sfx']:
@@ -28,7 +28,8 @@ for c in st.get('chapters',[]):
     if c['from'] not in fr:E.append(f'chapter {c["en"]} must start on a scene')
 for m in re.finditer(r'\bT\((\d+)',js):idx(int(m[1]),'scenes.js T()')
 for i,p in enumerate(P):
-    if len(p.split())>7:W.append(f'phrase {i} is long ({len(p.split())} words): {p}')
+    if len(p.split())>(12 if st.get('lang')=='en' else 7):W.append(f'phrase {i} is long ({len(p.split())} words): {p}')
+    if st.get('lang')=='en':continue
     for w in re.findall(r"[A-Za-z][A-Za-z&'.-]*(?: [A-Z][A-Za-z&'.-]*)*",p):
         if not any(k in w or w in k for k in st['spoken']):E.append(f'phrase {i}: add "{w}" to "spoken" with its Urdu spelling')
 if 'BRAND' in ' '.join(P) or 'BRAND' in js:W.append('template text (BRAND) is still in the episode')
