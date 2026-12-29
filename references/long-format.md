@@ -35,10 +35,11 @@ Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets
 - Puppets: scale 0.7-0.76 for main people, 0.4-0.5 for crowds. Use the width: two sides, not one centre.
 
 ## Voice
-- Free: Piper `ur_PK-fasih-medium` (MIT licence), offline, exact timing. Flatter than the paid voice and weak on some names; respell with `say`, then transcribe to check.
+- **Final videos, short or long: use the same emotional voice as the shorts** (elevenlabs_v4, preset "Mark", see `voice-and-sound.md`) or the user's own recording. Then `./make.sh examples/<b> voice.mp3`.
+- Quote the price on the full script before building scenes. Seen: 3.68 credits for the Nike short, 6.9 for the 2 min sample. If the balance is short, say so and ask; do not quietly swap in the free voice.
+- **Free voice: drafts only.** Piper `ur_PK-fasih-medium` (MIT licence) is offline and gives exact timing, but the user found it fake and without emotion. Use it to time and preview scenes. Respell weak words with `say`.
   `FREE_VOICE=/path/ur_PK-fasih-medium.onnx ./make.sh examples/<b>`
   Model: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ur_PK-fasih-medium.tar.bz2
-- Paid or your own recording: `./make.sh examples/<b> voice.mp3` aligns it as usual. Prices seen: elevenlabs_v4 about 3.7 credits for 1,070 characters, its Turbo version and Text to Speech V2 about 1.05 for 350 characters.
 
 ## Output
 `final.mp4`, `chapters.txt` (paste into the YouTube description; starts at 00:00, each chapter 10 s or longer) and `thumbnail.jpg` (1280x720).

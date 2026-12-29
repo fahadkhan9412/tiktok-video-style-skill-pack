@@ -24,4 +24,4 @@
 | `examples/nike/` | Nike short |
 | `examples/zara/` | Poori misaal: script, scenes, awaaz, sources (`final.mp4` `make.sh` se banti hai) |
 
-**Awaaz:** muft Urdu awaaz `scripts/free_voice.py` se ban jati hai (model alag se download hota hai, dekhein `references/long-format.md`). Behtar awaaz ke liye text-to-speech service ya apni recording use karein: `./make.sh examples/<brand> voice.mp3`
+**Awaaz:** draft ke liye muft Urdu awaaz (final video ke liye nahi) `scripts/free_voice.py` se ban jati hai (model alag se download hota hai, dekhein `references/long-format.md`). Behtar awaaz ke liye text-to-speech service ya apni recording use karein: `./make.sh examples/<brand> voice.mp3`
