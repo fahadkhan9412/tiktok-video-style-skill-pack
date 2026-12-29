@@ -128,6 +128,7 @@ Flat on top. Flat on the bottom. ^pop,pop@.5
 Now you can stack them like bricks. ^pop,pop@.3,pop@.6
 He covers them in light, waterproof canvas, ^pop
 in a quiet grey. ^ding
+It even gets a royal name. Trianon! ^win
 [asnieres | Louis Vuitton · Heritage]
 ! 0:*1859*
 Orders explode. ^cash
@@ -154,6 +155,11 @@ His shop is destroyed. ^stamp
 He is nearly fifty years old.
 After all those years, he is back at the start. ^clock
 What would you do?
+[choice | Biography.com]
+! 0:GIVE 0:*UP?*
+Give up? ^buzz
+Or start again? ^riser
+Louis starts again. ^boom
 [scribe | Biography.com]
 ! 0:*1* 0:RUE 0:SCRIBE
 Louis opens a new shop, ^pop
@@ -183,6 +189,11 @@ And they copy the stripes. ^fail
 In eighteen eighty-eight, he tries a chessboard. ^pop
 It is called Damier. ^ding
 And they copy that too. ^fail
+[outside | Louis Vuitton · Heritage]
+! 0:LOOK 0:*CLOSELY*
+But look closely. ^click
+For the first time, ^riser
+his name is on the outside of the trunk! ^stamp
 [lock | Louis Vuitton · A Legendary History]
 ! 0:THE 0:*LOCK*
 Meanwhile, his son Georges works on a lock. ^click
@@ -226,12 +237,18 @@ And it was a goodbye, from a son to his father. ^ding
 ! 0:FOUR 0:YEARS 0:*LATE*
 Louis had been dead for four years. ^clock
 He never saw it.
-[irony | Louis Vuitton FAQ · 2010 figures]
+[irony | Louis Vuitton FAQ · 2010 figures | wide]
 ! 0:10,673 0:*RAIDS*
 And did it stop the fakes? ^riser
 Not exactly. ^fail
 In two thousand and ten alone, ^boom
 the company counted more than ten thousand raids. ^stamp
+[spot | - | wide]
+! 0:SPOT 0:THE 0:*FAKE*
+Quick test! One of these bags is fake. ^pop,pop@.2,pop@.4
+Three. Two. One. ^clock
+Number two! ^boom
+Look at the letters. They are backwards! ^ding
 
 ## Bright Lights, Dark Years | #2a2350 | tear
 Chapter six. ^boom
@@ -284,6 +301,13 @@ He is sixty-five, when most people retire. ^clock
 And he has one simple idea. ^riser
 Open our own shops, all over the world. ^pop
 In seven years, sales grow fifteen times! ^cash
+[recap | -]
+! 0:SO 0:*FAR*
+So, quick recap! ^whoosh
+A boy walks to Paris. ^pop
+A round trunk goes flat. ^stamp
+A son draws a pattern. ^ding
+Now comes the big money. ^cash
 [merger | LVMH · 1987]
 ! 0:*1987*
 In nineteen eighty-seven, he joins with Moët Hennessy. ^boom
@@ -294,9 +318,15 @@ The new giant is called LVMH. ^win
 But the partners start to fight. ^buzz
 And a younger man is watching. ^riser
 Bernard Arnault. ^boom
+[franc | Fortune, 2024 · Wikipedia]
+! 0:*ONE* 0:*FRANC*
+In nineteen eighty-four, he took over a broken textile group. ^fail
+The price? Reportedly, one symbolic franc! ^ding
+Everybody saw dying factories. ^pop
+He saw one jewel inside. ^sparkle
 [dior | Fortune]
 ! 0:HE 0:OWNS 0:*DIOR*
-He already owns Christian Dior. ^pop
+Christian Dior. ^boom
 Now he starts buying shares. ^cash
 And more shares. ^cash
 And more. ^cash
@@ -344,6 +374,7 @@ His first show closes a bridge in Paris. ^cheer
 And the trunks? They never stopped. ^riser
 Since twenty ten, the football World Cup trophy travels, ^cheer
 in a Louis Vuitton trunk! ^win
+Twenty twenty-six was already the fifth time! ^cheer
 
 ## The Secret In Your Hands | #a8472a | tear
 Chapter nine. ^boom
@@ -371,6 +402,12 @@ It is the same idea, that Louis had for his trunks. ^ding
 So what are people really paying for? ^riser
 The craft, yes. ^pop
 But also the story, and the name. ^sparkle
+[buy | - | wide]
+! 0:WOULD 0:YOU 0:*BUY?*
+Would you buy one? ^pop
+Yes? ^ding
+Or no? ^buzz
+Tell me in the comments! ^pop
 [sale | Louis Vuitton FAQ]
 ! 0:*SALE?* 1:NEVER
 The company says it never discounts. ^stamp
@@ -380,12 +417,12 @@ No sales. No outlets. ^buzz,buzz@.5
 You may have heard, that they burn unsold bags. ^riser
 Many websites repeat it. ^pop
 But we found no solid public proof. ^stamp
-[hermes | Kantar BrandZ, 2026]
+[hermes | Kantar BrandZ, 2026 | wide]
 ! 0:*NUMBER* 0:*TWO*
 And even giants can slip. ^riser
 In twenty twenty-six, Hermès passed Louis Vuitton, ^boom
 as the most valuable luxury brand in the world. ^stamp
-[value | Kantar BrandZ, 2026]
+[value | Kantar BrandZ, 2026 | wide]
 ! 0:$87.5 0:*BILLION*
 But the name is still worth, ^roll
 more than eighty-seven billion dollars. ^cash,boom
@@ -400,7 +437,7 @@ Four hundred and seventy kilometres to go. ^pop
 The next time you see those two letters, ^riser
 you will know something, ^pop
 that Louis Vuitton himself never knew. ^sparkle
-[next | - | tear nochip]
+[next | - | tear nochip wide]
 ! 0:WHO 0:IS 0:*NEXT?*
 So, whose story should we tell next? ^whoosh
 Gucci? ^pop

@@ -25,7 +25,9 @@ Read as web search extracts, not full articles. Open them before publishing if a
 | LVMH 1987; Arnault 43.5% by 1989; about 18 months of battle; Racamier resigned in April 1990 | UPI; Wikipedia; Fortune | |
 | Jacobs 1997, Sprouse 2001, Murakami 33 colours | Sotheby's | |
 | Abloh 2018, Pharrell Williams 2023 on the Pont Neuf | Andscape; others | |
-| World Cup trophy trunk since 2010 | FIFA; Yanko Design | |
+| World Cup trophy trunk since 2010, 2026 the fifth time | FIFA; Yanko Design | |
+| Arnault took over the broken Boussac textile group in 1984, which owned Dior, for one symbolic franc | Fortune 2024; Wikipedia | Reported prices differ, so the script says "reportedly" |
+| Grey canvas called Trianon; Damier the first canvas with the Vuitton name on the outside | LV Heritage | |
 | Monogram is coated cotton canvas, not leather | LV FAQ; Rebag | True of the classic canvas bags; LV also sells leather ones |
 | No discounts, no outlets | LV FAQ | The company's own statement |
 | Burning unsold bags | The Fashion Law | Told as not proven |
@@ -50,6 +52,7 @@ https://leatherbiz.com/News/72132
 https://www.upi.com/Archives/1990/04/26/Racamier-resigns-as-head-of-Louis-Vuitton/7348641102400/
 https://en.wikipedia.org/wiki/Bernard_Arnault
 https://fortune.com/2023/06/01/how-did-lvmh-billionaire-ceo-bernard-arnault-make-his-money/
+https://fortune.com/2024/12/11/bernard-arnault-one-franc-dior-deal-lvmh
 https://www.sothebys.com/en/articles/takashi-murakami-x-louis-vuitton-the-fashion-collaboration-that-defined-a-generation
 https://andscape.com/features/pharrell-fuses-entertainment-and-fashion-for-confident-louis-vuitton-menswear-debut/
 https://inside.fifa.com/en/news/louis-vuitton-trophy-trunk-world-cup-2026-final-official-supplier-branded-licensee

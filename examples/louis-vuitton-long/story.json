@@ -1,13 +1,14 @@
 {
  "title": "The Boy Who Became Louis Vuitton",
  "lang": "en",
+ "fast": true,
  "format": "long",
  "episode": 4,
- "hold": 15,
- "gap": 0.28,
- "gap_paragraph": 0.55,
+ "hold": 10,
+ "gap": 0.14,
+ "gap_paragraph": 0.32,
  "draft_speaker": 16,
- "pace": 1.09,
+ "pace": 0.98,
  "music": [
   [
    0,
@@ -15,11 +16,19 @@
   ],
   [
    14,
+   "mystery2"
+  ],
+  [
+   19,
    "sad"
   ],
   [
-   34,
+   27,
    "upbeat"
+  ],
+  [
+   34,
+   "bright"
   ],
   [
    36,
@@ -38,114 +47,126 @@
    "upbeat"
   ],
   [
-   80,
+   81,
    "tension"
   ],
   [
-   89,
+   90,
    "sad"
   ],
   [
-   92,
+   93,
+   "tension"
+  ],
+  [
+   96,
    "bright"
   ],
   [
-   99,
+   103,
    "mystery"
-  ],
-  [
-   109,
-   "tension"
   ],
   [
    116,
+   "tension"
+  ],
+  [
+   123,
    "sad"
   ],
   [
-   122,
+   129,
    "mystery"
   ],
   [
-   128,
+   135,
    "bright"
   ],
   [
-   134,
+   141,
    "mystery2"
   ],
   [
-   138,
+   145,
    "upbeat"
   ],
   [
    149,
+   "bright"
+  ],
+  [
+   160,
    "tension"
   ],
   [
-   157,
+   168,
    "mystery"
   ],
   [
-   165,
+   176,
    "upbeat"
   ],
   [
-   171,
+   179,
+   "bright"
+  ],
+  [
+   187,
    "tension"
-  ],
-  [
-   181,
-   "sad"
-  ],
-  [
-   184,
-   "upbeat"
   ],
   [
    201,
-   "bright"
+   "sad"
   ],
   [
    204,
-   "mystery2"
-  ],
-  [
-   210,
-   "tension"
-  ],
-  [
-   211,
-   "bright"
-  ],
-  [
-   216,
-   "mystery"
-  ],
-  [
-   221,
-   "tension"
-  ],
-  [
-   227,
    "upbeat"
   ],
   [
-   229,
-   "sad"
+   221,
+   "bright"
+  ],
+  [
+   225,
+   "mystery2"
+  ],
+  [
+   231,
+   "tension"
   ],
   [
    232,
    "bright"
   ],
   [
-   239,
+   237,
+   "mystery"
+  ],
+  [
+   246,
+   "tension"
+  ],
+  [
+   252,
+   "upbeat"
+  ],
+  [
+   254,
+   "sad"
+  ],
+  [
+   257,
+   "bright"
+  ],
+  [
+   264,
    "upbeat"
   ]
  ],
  "raaz": [
   45,
-  128,
-  210,
+  135,
+  231,
   14
  ],
  "phrases": [
@@ -225,6 +246,7 @@
   "Now you can stack them like bricks.",
   "He covers them in light, waterproof canvas,",
   "in a quiet grey.",
+  "It even gets a royal name. Trianon!",
   "Orders explode.",
   "In eighteen fifty-nine, he builds a workshop in Asnières,",
   "beside the river, just outside Paris.",
@@ -241,6 +263,9 @@
   "He is nearly fifty years old.",
   "After all those years, he is back at the start.",
   "What would you do?",
+  "Give up?",
+  "Or start again?",
+  "Louis starts again.",
   "Louis opens a new shop,",
   "at number one, Rue Scribe.",
   "It is better than the old one!",
@@ -258,6 +283,9 @@
   "In eighteen eighty-eight, he tries a chessboard.",
   "It is called Damier.",
   "And they copy that too.",
+  "But look closely.",
+  "For the first time,",
+  "his name is on the outside of the trunk!",
   "Meanwhile, his son Georges works on a lock.",
   "A lock that no thief can pick.",
   "They are so sure of it, that Georges makes a challenge.",
@@ -287,6 +315,10 @@
   "Not exactly.",
   "In two thousand and ten alone,",
   "the company counted more than ten thousand raids.",
+  "Quick test! One of these bags is fake.",
+  "Three. Two. One.",
+  "Number two!",
+  "Look at the letters. They are backwards!",
   "Chapter six.",
   "Bright lights, dark years.",
   "In nineteen fourteen, Georges opens a palace of a shop,",
@@ -317,13 +349,22 @@
   "And he has one simple idea.",
   "Open our own shops, all over the world.",
   "In seven years, sales grow fifteen times!",
+  "So, quick recap!",
+  "A boy walks to Paris.",
+  "A round trunk goes flat.",
+  "A son draws a pattern.",
+  "Now comes the big money.",
   "In nineteen eighty-seven, he joins with Moët Hennessy.",
   "Champagne, cognac and handbags.",
   "The new giant is called LVMH.",
   "But the partners start to fight.",
   "And a younger man is watching.",
   "Bernard Arnault.",
-  "He already owns Christian Dior.",
+  "In nineteen eighty-four, he took over a broken textile group.",
+  "The price? Reportedly, one symbolic franc!",
+  "Everybody saw dying factories.",
+  "He saw one jewel inside.",
+  "Christian Dior.",
   "Now he starts buying shares.",
   "And more shares.",
   "And more.",
@@ -353,6 +394,7 @@
   "And the trunks? They never stopped.",
   "Since twenty ten, the football World Cup trophy travels,",
   "in a Louis Vuitton trunk!",
+  "Twenty twenty-six was already the fifth time!",
   "Chapter nine.",
   "The secret in your hands.",
   "Now, the last envelope.",
@@ -368,6 +410,10 @@
   "So what are people really paying for?",
   "The craft, yes.",
   "But also the story, and the name.",
+  "Would you buy one?",
+  "Yes?",
+  "Or no?",
+  "Tell me in the comments!",
   "The company says it never discounts.",
   "No sales. No outlets.",
   "You may have heard, that they burn unsold bags.",
@@ -522,295 +568,328 @@
   },
   {
    "id": "asnieres",
-   "from": 76,
+   "from": 77,
    "source": "Louis Vuitton · Heritage"
   },
   {
    "id": "ch4",
-   "from": 80,
+   "from": 81,
    "trans": "tear"
   },
   {
    "id": "war",
-   "from": 82,
+   "from": 83,
    "source": "Biography.com"
   },
   {
    "id": "ruins",
-   "from": 85,
+   "from": 86,
    "source": "Biography.com"
   },
   {
    "id": "age",
-   "from": 89,
+   "from": 90,
+   "source": "Biography.com"
+  },
+  {
+   "id": "choice",
+   "from": 93,
    "source": "Biography.com"
   },
   {
    "id": "scribe",
-   "from": 92,
+   "from": 96,
    "source": "Biography.com"
   },
   {
    "id": "jockey",
-   "from": 95,
+   "from": 99,
    "source": "Biography.com"
   },
   {
    "id": "ch5",
-   "from": 99,
+   "from": 103,
    "trans": "tear"
   },
   {
    "id": "copies",
-   "from": 101,
+   "from": 105,
    "source": "Louis Vuitton · Brand protection"
   },
   {
    "id": "stripes",
-   "from": 104,
+   "from": 108,
    "source": "Louis Vuitton · Heritage"
   },
   {
    "id": "damier",
-   "from": 106,
+   "from": 110,
    "source": "SCMP Style · 1888"
   },
   {
+   "id": "outside",
+   "from": 113,
+   "source": "Louis Vuitton · Heritage"
+  },
+  {
    "id": "lock",
-   "from": 109,
+   "from": 116,
    "source": "Louis Vuitton · A Legendary History"
   },
   {
    "id": "houdini",
-   "from": 112,
+   "from": 119,
    "source": "Louis Vuitton · A Legendary History"
   },
   {
    "id": "death",
-   "from": 116,
+   "from": 123,
    "source": "Wikipedia · Louis Vuitton (designer)"
   },
   {
    "id": "georges",
-   "from": 119,
+   "from": 126,
    "source": "Louis Vuitton · Heritage"
   },
   {
    "id": "design",
-   "from": 122,
-   "source": "Louis Vuitton · Heritage"
-  },
-  {
-   "id": "initials",
-   "from": 125,
-   "source": "Louis Vuitton · Heritage"
-  },
-  {
-   "id": "env2",
-   "from": 128,
-   "trans": "tear"
-  },
-  {
-   "id": "weapon",
    "from": 129,
    "source": "Louis Vuitton · Heritage"
   },
   {
-   "id": "never",
+   "id": "initials",
    "from": 132,
    "source": "Louis Vuitton · Heritage"
   },
   {
+   "id": "env2",
+   "from": 135,
+   "trans": "tear"
+  },
+  {
+   "id": "weapon",
+   "from": 136,
+   "source": "Louis Vuitton · Heritage"
+  },
+  {
+   "id": "never",
+   "from": 139,
+   "source": "Louis Vuitton · Heritage"
+  },
+  {
    "id": "irony",
-   "from": 134,
-   "source": "Louis Vuitton FAQ · 2010 figures"
+   "from": 141,
+   "source": "Louis Vuitton FAQ · 2010 figures",
+   "wide": 1
+  },
+  {
+   "id": "spot",
+   "from": 145,
+   "wide": 1
   },
   {
    "id": "ch6",
-   "from": 138,
+   "from": 149,
    "trans": "tear"
   },
   {
    "id": "champs",
-   "from": 140,
+   "from": 151,
    "source": "Louis Vuitton · Bonjour Paris"
   },
   {
    "id": "speedy",
-   "from": 143,
+   "from": 154,
    "source": "Sotheby's · Rebag"
   },
   {
    "id": "hepburn",
-   "from": 146,
+   "from": 157,
    "source": "Sotheby's"
   },
   {
    "id": "vichy",
-   "from": 149,
+   "from": 160,
    "source": "The Forward · Bonvicini, 2004"
   },
   {
    "id": "book",
-   "from": 151,
+   "from": 162,
    "source": "The Forward · Bonvicini, 2004"
   },
   {
    "id": "after",
-   "from": 155,
+   "from": 166,
    "source": "The Forward"
   },
   {
    "id": "ch7",
-   "from": 157,
+   "from": 168,
    "trans": "tear"
   },
   {
    "id": "two",
-   "from": 159,
+   "from": 170,
    "source": "Moodie Davitt Report"
   },
   {
    "id": "racamier",
-   "from": 162,
+   "from": 173,
    "source": "Leatherbiz · Wikipedia"
   },
   {
    "id": "fifteen",
-   "from": 165,
+   "from": 176,
    "source": "Encyclopedia.com"
   },
   {
+   "id": "recap",
+   "from": 179
+  },
+  {
    "id": "merger",
-   "from": 168,
+   "from": 184,
    "source": "LVMH · 1987"
   },
   {
    "id": "arnault",
-   "from": 171,
+   "from": 187,
    "source": "Fortune · Encyclopedia.com"
   },
   {
+   "id": "franc",
+   "from": 190,
+   "source": "Fortune, 2024 · Wikipedia"
+  },
+  {
    "id": "dior",
-   "from": 174,
+   "from": 194,
    "source": "Fortune"
   },
   {
    "id": "percent",
-   "from": 178,
+   "from": 198,
    "source": "Wikipedia · Bernard Arnault"
   },
   {
    "id": "resign",
-   "from": 181,
+   "from": 201,
    "source": "UPI Archives, 1990"
   },
   {
    "id": "ch8",
-   "from": 184,
-   "trans": "tear"
-  },
-  {
-   "id": "jacobs",
-   "from": 186,
-   "source": "Sotheby's · Fashionphile"
-  },
-  {
-   "id": "sprouse",
-   "from": 189,
-   "source": "Sotheby's"
-  },
-  {
-   "id": "murakami",
-   "from": 193,
-   "source": "Sotheby's"
-  },
-  {
-   "id": "abloh",
-   "from": 196,
-   "source": "AP · Andscape"
-  },
-  {
-   "id": "pharrell",
-   "from": 198,
-   "source": "Business of Fashion · Wallpaper"
-  },
-  {
-   "id": "cup",
-   "from": 201,
-   "source": "FIFA · Yanko Design, 2026"
-  },
-  {
-   "id": "ch9",
    "from": 204,
    "trans": "tear"
   },
   {
-   "id": "ask",
+   "id": "jacobs",
    "from": 206,
+   "source": "Sotheby's · Fashionphile"
+  },
+  {
+   "id": "sprouse",
+   "from": 209,
+   "source": "Sotheby's"
+  },
+  {
+   "id": "murakami",
+   "from": 213,
+   "source": "Sotheby's"
+  },
+  {
+   "id": "abloh",
+   "from": 216,
+   "source": "AP · Andscape"
+  },
+  {
+   "id": "pharrell",
+   "from": 218,
+   "source": "Business of Fashion · Wallpaper"
+  },
+  {
+   "id": "cup",
+   "from": 221,
+   "source": "FIFA · Yanko Design, 2026"
+  },
+  {
+   "id": "ch9",
+   "from": 225,
+   "trans": "tear"
+  },
+  {
+   "id": "ask",
+   "from": 227,
    "source": "Louis Vuitton FAQ"
   },
   {
    "id": "env3",
-   "from": 210,
+   "from": 231,
    "trans": "tear"
   },
   {
    "id": "canvas",
-   "from": 211,
+   "from": 232,
    "source": "Louis Vuitton FAQ · Rebag"
   },
   {
    "id": "same",
-   "from": 214,
+   "from": 235,
    "source": "Louis Vuitton · Heritage"
   },
   {
    "id": "pay",
-   "from": 216,
+   "from": 237,
    "source": "Louis Vuitton FAQ"
   },
   {
+   "id": "buy",
+   "from": 240,
+   "wide": 1
+  },
+  {
    "id": "sale",
-   "from": 219,
+   "from": 244,
    "source": "Louis Vuitton FAQ"
   },
   {
    "id": "burn",
-   "from": 221,
+   "from": 246,
    "source": "The Fashion Law"
   },
   {
    "id": "hermes",
-   "from": 224,
-   "source": "Kantar BrandZ, 2026"
+   "from": 249,
+   "source": "Kantar BrandZ, 2026",
+   "wide": 1
   },
   {
    "id": "value",
-   "from": 227,
-   "source": "Kantar BrandZ, 2026"
+   "from": 252,
+   "source": "Kantar BrandZ, 2026",
+   "wide": 1
   },
   {
    "id": "back",
-   "from": 229,
+   "from": 254,
    "source": "Louis Vuitton · Heritage",
    "trans": "tear",
    "nochip": 1
   },
   {
    "id": "back2",
-   "from": 232,
+   "from": 257,
    "nochip": 1
   },
   {
    "id": "next",
-   "from": 235,
+   "from": 260,
    "trans": "tear",
-   "nochip": 1
+   "nochip": 1,
+   "wide": 1
   },
   {
    "id": "end",
-   "from": 239,
+   "from": 264,
    "trans": "tear",
    "nochip": 1
   }
@@ -1174,47 +1253,47 @@
   [
    76,
    0.0,
-   "cash"
+   "win"
   ],
   [
    77,
    0.0,
-   "pop"
+   "cash"
   ],
   [
-   79,
+   78,
    0.0,
-   "win"
+   "pop"
   ],
   [
    80,
    0.0,
-   "boom"
+   "win"
   ],
   [
-   82,
+   81,
    0.0,
    "boom"
   ],
   [
    83,
    0.0,
-   "heartbeat"
+   "boom"
   ],
   [
    84,
    0.0,
-   "pop"
+   "heartbeat"
   ],
   [
    85,
    0.0,
-   "fail"
+   "pop"
   ],
   [
    86,
    0.0,
-   "buzz"
+   "fail"
   ],
   [
    87,
@@ -1224,52 +1303,57 @@
   [
    88,
    0.0,
+   "buzz"
+  ],
+  [
+   89,
+   0.0,
    "stamp"
   ],
   [
-   90,
+   91,
    0.0,
    "clock"
   ],
   [
-   92,
-   0.0,
-   "pop"
-  ],
-  [
    93,
    0.0,
-   "stamp"
+   "buzz"
   ],
   [
    94,
    0.0,
-   "ding"
+   "riser"
   ],
   [
    95,
    0.0,
-   "pop"
+   "boom"
   ],
   [
    96,
    0.0,
-   "cash"
+   "pop"
   ],
   [
    97,
    0.0,
-   "riser"
+   "stamp"
   ],
   [
    98,
    0.0,
-   "whoosh"
+   "ding"
   ],
   [
    99,
    0.0,
-   "boom"
+   "pop"
+  ],
+  [
+   100,
+   0.0,
+   "cash"
   ],
   [
    101,
@@ -1279,32 +1363,17 @@
   [
    102,
    0.0,
-   "pop"
-  ],
-  [
-   102,
-   0.2,
-   "pop"
-  ],
-  [
-   102,
-   0.4,
-   "pop"
+   "whoosh"
   ],
   [
    103,
    0.0,
-   "buzz"
-  ],
-  [
-   104,
-   0.0,
-   "whoosh"
+   "boom"
   ],
   [
    105,
    0.0,
-   "fail"
+   "riser"
   ],
   [
    106,
@@ -1312,44 +1381,54 @@
    "pop"
   ],
   [
+   106,
+   0.2,
+   "pop"
+  ],
+  [
+   106,
+   0.4,
+   "pop"
+  ],
+  [
    107,
    0.0,
-   "ding"
+   "buzz"
   ],
   [
    108,
    0.0,
-   "fail"
+   "whoosh"
   ],
   [
    109,
    0.0,
-   "click"
+   "fail"
   ],
   [
    110,
    0.0,
-   "stamp"
+   "pop"
   ],
   [
    111,
    0.0,
-   "riser"
+   "ding"
   ],
   [
    112,
    0.0,
-   "roll"
+   "fail"
   ],
   [
    113,
    0.0,
-   "boom"
+   "click"
   ],
   [
    114,
    0.0,
-   "paper"
+   "riser"
   ],
   [
    115,
@@ -1359,97 +1438,102 @@
   [
    116,
    0.0,
-   "heartbeat"
+   "click"
   ],
   [
-   119,
-   0.0,
-   "pop"
-  ],
-  [
-   120,
-   0.0,
-   "pop"
-  ],
-  [
-   121,
-   0.0,
-   "buzz"
-  ],
-  [
-   122,
-   0.0,
-   "typewriter"
-  ],
-  [
-   123,
-   0.0,
-   "pop"
-  ],
-  [
-   123,
-   0.5,
-   "pop"
-  ],
-  [
-   123,
-   1.0,
-   "pop"
-  ],
-  [
-   124,
-   0.0,
-   "riser"
-  ],
-  [
-   125,
-   0.0,
-   "roll"
-  ],
-  [
-   126,
-   0.0,
-   "boom"
-  ],
-  [
-   127,
-   0.0,
-   "win"
-  ],
-  [
-   128,
-   0.35,
-   "sparkle"
-  ],
-  [
-   130,
+   117,
    0.0,
    "stamp"
   ],
   [
-   131,
-   0.0,
-   "ding"
-  ],
-  [
-   132,
-   0.0,
-   "clock"
-  ],
-  [
-   134,
+   118,
    0.0,
    "riser"
   ],
   [
-   135,
+   119,
    0.0,
-   "fail"
+   "roll"
   ],
   [
-   136,
+   120,
    0.0,
    "boom"
+  ],
+  [
+   121,
+   0.0,
+   "paper"
+  ],
+  [
+   122,
+   0.0,
+   "stamp"
+  ],
+  [
+   123,
+   0.0,
+   "heartbeat"
+  ],
+  [
+   126,
+   0.0,
+   "pop"
+  ],
+  [
+   127,
+   0.0,
+   "pop"
+  ],
+  [
+   128,
+   0.0,
+   "buzz"
+  ],
+  [
+   129,
+   0.0,
+   "typewriter"
+  ],
+  [
+   130,
+   0.0,
+   "pop"
+  ],
+  [
+   130,
+   0.5,
+   "pop"
+  ],
+  [
+   130,
+   1.0,
+   "pop"
+  ],
+  [
+   131,
+   0.0,
+   "riser"
+  ],
+  [
+   132,
+   0.0,
+   "roll"
+  ],
+  [
+   133,
+   0.0,
+   "boom"
+  ],
+  [
+   134,
+   0.0,
+   "win"
+  ],
+  [
+   135,
+   0.35,
+   "sparkle"
   ],
   [
    137,
@@ -1459,77 +1543,87 @@
   [
    138,
    0.0,
-   "boom"
+   "ding"
   ],
   [
-   140,
+   139,
    0.0,
-   "boom"
+   "clock"
   ],
   [
    141,
    0.0,
-   "cheer"
+   "riser"
   ],
   [
    142,
    0.0,
-   "camera"
+   "fail"
   ],
   [
    143,
    0.0,
-   "train"
+   "boom"
   ],
   [
    144,
+   0.0,
+   "stamp"
+  ],
+  [
+   145,
    0.0,
    "pop"
   ],
   [
    145,
-   0.0,
-   "ding"
+   0.2,
+   "pop"
+  ],
+  [
+   145,
+   0.4,
+   "pop"
   ],
   [
    146,
    0.0,
-   "camera"
+   "clock"
   ],
   [
    147,
    0.0,
-   "camera"
+   "boom"
   ],
   [
    148,
    0.0,
-   "win"
+   "ding"
   ],
   [
    149,
    0.0,
-   "heartbeat"
+   "boom"
   ],
   [
    151,
    0.0,
-   "paper"
+   "boom"
   ],
   [
    152,
    0.0,
-   "pop"
+   "cheer"
   ],
   [
    153,
    0.0,
-   "stamp"
+   "camera"
   ],
   [
    154,
    0.0,
-   "heartbeat"
+   "train"
   ],
   [
    155,
@@ -1539,37 +1633,32 @@
   [
    156,
    0.0,
-   "clock"
+   "ding"
   ],
   [
    157,
    0.0,
-   "boom"
+   "camera"
+  ],
+  [
+   158,
+   0.0,
+   "camera"
   ],
   [
    159,
    0.0,
-   "boom"
+   "win"
   ],
   [
    160,
    0.0,
-   "pop"
-  ],
-  [
-   160,
-   0.3,
-   "pop"
-  ],
-  [
-   161,
-   0.0,
-   "stamp"
+   "heartbeat"
   ],
   [
    162,
    0.0,
-   "pop"
+   "paper"
   ],
   [
    163,
@@ -1579,12 +1668,12 @@
   [
    164,
    0.0,
-   "clock"
+   "stamp"
   ],
   [
    165,
    0.0,
-   "riser"
+   "heartbeat"
   ],
   [
    166,
@@ -1594,7 +1683,7 @@
   [
    167,
    0.0,
-   "cash"
+   "clock"
   ],
   [
    168,
@@ -1602,39 +1691,29 @@
    "boom"
   ],
   [
-   169,
-   0.0,
-   "pop"
-  ],
-  [
-   169,
-   0.4,
-   "pop"
-  ],
-  [
-   169,
-   0.8,
-   "pop"
-  ],
-  [
    170,
    0.0,
-   "win"
+   "boom"
   ],
   [
    171,
    0.0,
-   "buzz"
+   "pop"
+  ],
+  [
+   171,
+   0.3,
+   "pop"
   ],
   [
    172,
    0.0,
-   "riser"
+   "stamp"
   ],
   [
    173,
    0.0,
-   "boom"
+   "pop"
   ],
   [
    174,
@@ -1644,47 +1723,47 @@
   [
    175,
    0.0,
-   "cash"
+   "clock"
   ],
   [
    176,
    0.0,
-   "cash"
+   "riser"
   ],
   [
    177,
    0.0,
-   "cash"
+   "pop"
   ],
   [
    178,
    0.0,
-   "boom"
+   "cash"
   ],
   [
    179,
    0.0,
-   "stamp"
+   "whoosh"
   ],
   [
    180,
    0.0,
-   "clock"
+   "pop"
   ],
   [
    181,
    0.0,
-   "fail"
+   "stamp"
   ],
   [
    182,
    0.0,
-   "pop"
+   "ding"
   ],
   [
    183,
    0.0,
-   "stamp"
+   "cash"
   ],
   [
    184,
@@ -1692,19 +1771,34 @@
    "boom"
   ],
   [
+   185,
+   0.0,
+   "pop"
+  ],
+  [
+   185,
+   0.4,
+   "pop"
+  ],
+  [
+   185,
+   0.8,
+   "pop"
+  ],
+  [
    186,
    0.0,
-   "boom"
+   "win"
   ],
   [
    187,
    0.0,
-   "camera"
+   "buzz"
   ],
   [
    188,
    0.0,
-   "ding"
+   "riser"
   ],
   [
    189,
@@ -1714,87 +1808,72 @@
   [
    190,
    0.0,
-   "whoosh"
+   "fail"
   ],
   [
    191,
    0.0,
-   "buzz"
+   "ding"
   ],
   [
    192,
    0.0,
-   "cash"
+   "pop"
   ],
   [
    193,
    0.0,
-   "pop"
+   "sparkle"
   ],
   [
    194,
-   0.0,
-   "pop"
-  ],
-  [
-   194,
-   0.2,
-   "pop"
-  ],
-  [
-   194,
-   0.4,
-   "pop"
-  ],
-  [
-   194,
-   0.6,
-   "pop"
-  ],
-  [
-   195,
-   0.0,
-   "win"
-  ],
-  [
-   196,
    0.0,
    "boom"
   ],
   [
+   195,
+   0.0,
+   "cash"
+  ],
+  [
+   196,
+   0.0,
+   "cash"
+  ],
+  [
    197,
    0.0,
-   "cheer"
+   "cash"
   ],
   [
    198,
    0.0,
-   "pop"
+   "boom"
   ],
   [
    199,
    0.0,
-   "camera"
+   "stamp"
   ],
   [
    200,
    0.0,
-   "cheer"
+   "clock"
   ],
   [
    201,
    0.0,
-   "riser"
+   "fail"
   ],
   [
    202,
    0.0,
-   "cheer"
+   "pop"
   ],
   [
    203,
    0.0,
-   "win"
+   "stamp"
   ],
   [
    204,
@@ -1804,51 +1883,51 @@
   [
    206,
    0.0,
-   "heartbeat"
+   "boom"
   ],
   [
    207,
    0.0,
-   "pop"
+   "camera"
   ],
   [
    208,
    0.0,
-   "clock"
+   "ding"
   ],
   [
    209,
    0.0,
-   "buzz"
+   "boom"
   ],
   [
    210,
-   0.35,
-   "sparkle"
+   0.0,
+   "whoosh"
   ],
   [
    211,
    0.0,
-   "stamp"
+   "buzz"
   ],
   [
    212,
    0.0,
-   "pop"
-  ],
-  [
-   212,
-   0.5,
-   "pop"
+   "cash"
   ],
   [
    213,
    0.0,
-   "ding"
+   "pop"
   ],
   [
    214,
    0.0,
+   "pop"
+  ],
+  [
+   214,
+   0.2,
    "pop"
   ],
   [
@@ -1858,43 +1937,38 @@
   ],
   [
    214,
-   0.8,
+   0.6,
    "pop"
   ],
   [
    215,
    0.0,
-   "ding"
+   "win"
   ],
   [
    216,
    0.0,
-   "riser"
+   "boom"
   ],
   [
    217,
    0.0,
-   "pop"
+   "cheer"
   ],
   [
    218,
    0.0,
-   "sparkle"
+   "pop"
   ],
   [
    219,
    0.0,
-   "stamp"
+   "camera"
   ],
   [
    220,
    0.0,
-   "buzz"
-  ],
-  [
-   220,
-   0.5,
-   "buzz"
+   "cheer"
   ],
   [
    221,
@@ -1904,17 +1978,17 @@
   [
    222,
    0.0,
-   "pop"
+   "cheer"
   ],
   [
    223,
    0.0,
-   "stamp"
+   "win"
   ],
   [
    224,
    0.0,
-   "riser"
+   "cheer"
   ],
   [
    225,
@@ -1922,39 +1996,34 @@
    "boom"
   ],
   [
-   226,
-   0.0,
-   "stamp"
-  ],
-  [
    227,
    0.0,
-   "roll"
+   "heartbeat"
   ],
   [
    228,
    0.0,
-   "cash"
+   "pop"
   ],
   [
-   228,
+   229,
    0.0,
-   "boom"
+   "clock"
   ],
   [
    230,
    0.0,
-   "pop"
+   "buzz"
   ],
   [
    231,
-   0.0,
-   "pop"
+   0.35,
+   "sparkle"
   ],
   [
    232,
    0.0,
-   "riser"
+   "stamp"
   ],
   [
    233,
@@ -1962,27 +2031,172 @@
    "pop"
   ],
   [
+   233,
+   0.5,
+   "pop"
+  ],
+  [
    234,
    0.0,
-   "sparkle"
+   "ding"
   ],
   [
    235,
    0.0,
-   "whoosh"
+   "pop"
+  ],
+  [
+   235,
+   0.4,
+   "pop"
+  ],
+  [
+   235,
+   0.8,
+   "pop"
   ],
   [
    236,
    0.0,
-   "pop"
+   "ding"
   ],
   [
    237,
+   0.0,
+   "riser"
+  ],
+  [
+   238,
    0.0,
    "pop"
   ],
   [
    239,
+   0.0,
+   "sparkle"
+  ],
+  [
+   240,
+   0.0,
+   "pop"
+  ],
+  [
+   241,
+   0.0,
+   "ding"
+  ],
+  [
+   242,
+   0.0,
+   "buzz"
+  ],
+  [
+   243,
+   0.0,
+   "pop"
+  ],
+  [
+   244,
+   0.0,
+   "stamp"
+  ],
+  [
+   245,
+   0.0,
+   "buzz"
+  ],
+  [
+   245,
+   0.5,
+   "buzz"
+  ],
+  [
+   246,
+   0.0,
+   "riser"
+  ],
+  [
+   247,
+   0.0,
+   "pop"
+  ],
+  [
+   248,
+   0.0,
+   "stamp"
+  ],
+  [
+   249,
+   0.0,
+   "riser"
+  ],
+  [
+   250,
+   0.0,
+   "boom"
+  ],
+  [
+   251,
+   0.0,
+   "stamp"
+  ],
+  [
+   252,
+   0.0,
+   "roll"
+  ],
+  [
+   253,
+   0.0,
+   "cash"
+  ],
+  [
+   253,
+   0.0,
+   "boom"
+  ],
+  [
+   255,
+   0.0,
+   "pop"
+  ],
+  [
+   256,
+   0.0,
+   "pop"
+  ],
+  [
+   257,
+   0.0,
+   "riser"
+  ],
+  [
+   258,
+   0.0,
+   "pop"
+  ],
+  [
+   259,
+   0.0,
+   "sparkle"
+  ],
+  [
+   260,
+   0.0,
+   "whoosh"
+  ],
+  [
+   261,
+   0.0,
+   "pop"
+  ],
+  [
+   262,
+   0.0,
+   "pop"
+  ],
+  [
+   264,
    0.0,
    "ding"
   ]
@@ -2013,64 +2227,70 @@
   66,
   69,
   72,
-  75,
-  79,
-  81,
-  84,
-  88,
-  91,
-  94,
+  76,
+  80,
+  82,
+  85,
+  89,
+  92,
+  95,
   98,
-  100,
-  103,
-  105,
-  108,
-  111,
+  102,
+  104,
+  107,
+  109,
+  112,
   115,
   118,
-  121,
-  124,
-  127,
+  122,
+  125,
   128,
   131,
-  133,
-  137,
-  139,
-  142,
-  145,
+  134,
+  135,
+  138,
+  140,
+  144,
   148,
   150,
-  154,
+  153,
   156,
-  158,
+  159,
   161,
-  164,
+  165,
   167,
-  170,
-  173,
-  177,
-  180,
+  169,
+  172,
+  175,
+  178,
   183,
-  185,
-  188,
-  192,
-  195,
+  186,
+  189,
+  193,
   197,
   200,
   203,
   205,
-  209,
-  210,
-  213,
+  208,
+  212,
   215,
-  218,
+  217,
   220,
-  223,
+  224,
   226,
-  228,
+  230,
   231,
   234,
-  238
+  236,
+  239,
+  243,
+  245,
+  248,
+  251,
+  253,
+  256,
+  259,
+  263
  ],
  "chapters": [
   {
@@ -2091,32 +2311,32 @@
   {
    "title": "Everything Gone",
    "en": "Everything Gone",
-   "from": 80
+   "from": 81
   },
   {
    "title": "The Copycats",
    "en": "The Copycats",
-   "from": 99
+   "from": 103
   },
   {
    "title": "Bright Lights, Dark Years",
    "en": "Bright Lights, Dark Years",
-   "from": 138
+   "from": 149
   },
   {
    "title": "The Takeover",
    "en": "The Takeover",
-   "from": 157
+   "from": 168
   },
   {
    "title": "The Reinvention",
    "en": "The Reinvention",
-   "from": 184
+   "from": 204
   },
   {
    "title": "The Secret In Your Hands",
    "en": "The Secret In Your Hands",
-   "from": 204
+   "from": 225
   }
  ],
  "spoken": {}

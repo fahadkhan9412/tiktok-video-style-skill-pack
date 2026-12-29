@@ -77,3 +77,50 @@ def music(dur,plan):
         if mood in('upbeat','desi') and k in(0,4) :add(mus,t,_kick,.5)
         if mood=='tension' and k in(0,1):add(mus,t,_hb,.35)
     return mus
+
+# --- fast mode music, 118 bpm (story.json "fast":true): drums, moving bass, a tune, a break and a lift before every new part
+_r3=np.random.default_rng(29);_nz=lambda d:_r3.standard_normal(int(d*sr))
+_k2=np.sin(2*np.pi*np.cumsum(46+120*np.exp(-T(.24)*34))/sr)*np.exp(-T(.24)*13);_k2=np.tanh(_k2*1.6)
+_clap=sum(np.pad(flt(_nz(.13),[900,5200],'band')*np.exp(-T(.13)*34),(int(o*sr),int((.03-o)*sr)))[:int(.155*sr)] for o in(0,.012,.026))*.5
+_hat=flt(_nz(.05),7500,'high')*np.exp(-T(.05)*85);_ohat=flt(_nz(.2),7000,'high')*np.exp(-T(.2)*18)
+_shk=flt(_nz(.07),[4500,9500],'band')*np.sin(np.pi*T(.07)/.07)
+_crash=flt(_nz(1.8),4200,'high')*np.exp(-T(1.8)*2.6)
+def _bass(m,d):t=T(d);w=f(m);return np.tanh(1.7*(np.sin(2*np.pi*w*t)+.45*np.sin(4*np.pi*w*t)+.2*np.sin(6*np.pi*w*t)))*np.exp(-t*3.2)*np.minimum(1,t/.004)*np.minimum(1,(d-t)/.02)
+def _brass(ms,d):
+    t=T(d);return sum(sum(np.sin(2*np.pi*f(m)*h*t+h)/h for h in range(1,7)) for m in ms)*np.minimum(1,t/.012)*np.exp(-t*6)/3
+TUNES=[(0,None,2,None,1,None,2,3,None,2,None,1,0,None,1,None),(2,None,None,2,3,None,2,None,1,None,None,1,2,None,0,None),(0,1,2,None,3,None,2,1,0,None,2,None,1,None,None,None)]
+def music_fast(dur,plan,bpm=118):
+    """same arguments as music(); 16 steps to a bar, energy grows inside every part so nothing loops unchanged"""
+    N=int(dur*sr);mus=np.zeros(N);s16=60/bpm/4;starts=[a for a,_ in plan]+[dur];c0={}
+    def once(k,fn):
+        if k not in c0:c0[k]=fn()
+        return c0[k]
+    for n in range(int(dur/s16)+1):
+        t=n*s16;pi=max(i for i,(a,_) in enumerate(plan) if t>=a or i==0);mood=plan[pi][1];a,z=plan[pi][0],starts[pi+1]
+        bar=n//16;k=n%16;root,c=MOODS[mood][bar%4];in_=int((t-a)/(16*s16));left=z-t;dark=mood in('mystery','mystery2');soft=mood=='sad'
+        brk=left<4*s16*1.02 and z<dur          # last beat before a new part: drums stop, snare roll
+        lvl=0 if soft else min(3,1+in_//2+(mood in('upbeat','bright','desi')))
+        cn=list(c)+[c[0]+12]
+        if n and t-a<s16 and pi:add(mus,t,_crash,.20 if not soft else .08)
+        if brk:
+            if not soft:add(mus,t,_clap,.10+.05*(k%4))
+            continue
+        if soft:                                 # sad: heartbeat pulse and slow broken chords, still moving
+            if k in(0,8):add(mus,t,once(('b',root),lambda:pluck(root,1)),.34);add(mus,t,_k2,.22)
+            if k%2==0:add(mus,t,once(('p',cn[(k//2)%4]),lambda:pluck(cn[(k//2)%4]+12,.6)),.12)
+            if k%4==2:add(mus,t,_shk,.05)
+            continue
+        if k in((0,4,8,12) if lvl>=2 else (0,8,10)):add(mus,t,_k2,.50)
+        if k in(4,12):add(mus,t,_clap,.30)
+        if k%2==0:add(mus,t,_hat,.10 if k%4 else .06)
+        elif lvl>=2:add(mus,t,_shk,.075)
+        if lvl>=2 and k%4==2:add(mus,t,_ohat,.05)
+        bp={0:0,3:0,6:12,8:0,11:7,14:12} if lvl>=2 else {0:0,3:0,8:0,11:12}
+        if k in bp:m=root-(12 if root>47 else 0)+bp[k];add(mus,t,once(('B',m),lambda:_bass(m,s16*2.6)),.24)
+        if k in(2,6,10,14) or(lvl>=2 and k in(7,15)):add(mus,t,once(('c',c),lambda:sum(pluck(m,.28) for m in c)),.095)
+        if lvl>=2 and bar%2==0 and k in(0,3):add(mus,t,once(('H',c),lambda:_brass(c,.32)),.085 if not dark else .06)
+        q=TUNES[(bar//2+pi)%3][k]
+        if q is not None and(bar%4!=3 or lvl>=3) and in_>=1:add(mus,t,once(('T',cn[q]),lambda:pluck(cn[q]+12,.42)),.17)
+        if mood=='tension' and k in(1,5,9,13):add(mus,t,_shk,.09)
+        if bar%8==7 and k>=12:add(mus,t,_clap,.12)
+    return mus

@@ -38,6 +38,14 @@ Set `"format": "long"` in story.json. Same paper cut-out look, captions, secrets
 
 English draft voice (timing only): `pip install sherpa-onnx==1.10.46` and the model folder `kokoro-multi-lang-v1_0` as the voice path of `free_voice.py`. 1,350 words came to 9 min 50 s at pace 1.09.
 
+## Fast mode: always use it for long videos (`"fast": true` in story.json or meta.json)
+The user found the first long version slow and boring next to the shorts. Measured: a scene lasted 6.8 s against 3.0 s in the Zara short, and 29% of the time the picture hardly moved, against 4%. Fast mode fixes this in the engine:
+- The camera finds what is new in each phrase and jumps to it, then back to the wide shot: a new framing about every 2 s. Mark a scene `wide` when its art fills the screen (a vote, a row of things).
+- Whip, slide and flash cuts between scenes, captions of 2 to 5 words, everything bounces on the beat.
+- Music at 118 bpm with drums, bass and a tune, a break before each part, more and louder effects.
+
+Still your job: scenes of 3 to 6 s, a new picture inside each, a game for the viewer (spot the fake, yes or no) and a 6 s recap in the middle, voice at about 160 words a minute, short gaps (`gap` .14, `gap_paragraph` .32).
+
 ## Layout (1920x1080)
 - Floor line y=850. Headline Urdu y=104 size 104, years y=70 size 190. Caption y=934, source y=1036.
 - Keep art between y=260 and y=850. Badge and chapter tag top left, tracker top right: headlines stay between x=450 and x=1500.

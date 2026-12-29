@@ -1,7 +1,7 @@
 """For long videos: write one script.txt, get story.json and scenes.js with all phrase numbers filled in.
 usage: build_script.py examples/<brand>     needs script.txt, meta.json, scenes.src.js in that folder
 script.txt:  ## Chapter title | card colour | tear      (makes the chapter card scene ch1, ch2, ...)
-             [sceneId | source or - | tear nochip]      a scene; the lines after it are its phrases
+             [sceneId | source or - | tear nochip wide] a scene; the lines after it are its phrases
              ! 0:WORD 1:*RED*                           headline: phrase in the scene : word, *red*
              A spoken phrase ^pop,ding@.4               sounds after ^, @ = delay in seconds
              empty line = longer pause in the voice
@@ -15,6 +15,7 @@ def scene(i,src,opt):
     if src and src!='-':cur['source']=src
     if 'tear' in opt:cur['trans']='tear'
     if 'nochip' in opt:cur['nochip']=1
+    if 'wide' in opt:cur['wide']=1
     SC.append(cur)
 for ln in open(d+'/script.txt'):
     ln=ln.strip()

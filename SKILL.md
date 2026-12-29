@@ -42,6 +42,7 @@ If the pack is installed somewhere read-only or managed (a plugin or skills fold
 | `major_from` | Only without `music`: phrase where the music turns bright |
 | `scenes` | `id` (function in scenes.js), `from` (phrase), `trans: "tear"` for a paper wipe, `source` strip text |
 | `sfx` | `[phrase, delay in seconds, name]`; names are the files in `sounds/effects/` |
+| `fast` | `true` for every long video: camera cuts, quick captions, beat music, see `references/long-format.md` |
 | `format`, `chapters`, `hold` | Long videos, see `references/long-format.md` |
 
 Adding or removing a phrase shifts every later index, also in scenes.js. Finish the script before the scenes.
